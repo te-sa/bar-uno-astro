@@ -1,7 +1,7 @@
 ---
-title: Weekly Specials 23.11.-27.11.
+title: Weekly Specials 30.11.-4.12.
 items:
-  - name: 'Hauslimo: Limette-Holunder'
+  - name: 'Hauslimo: Limette-Johannisbeere'
     allergens: ''
     price: '4,80'
     comment: ''
@@ -9,27 +9,27 @@ items:
     allergens: ''
     price: '6,80'
     comment: mit Wiener Würstl +1,50
-  - name: Gemischter Salat mit roter Bete und Burrata
+  - name: Gemischter Salat mit Avocado und Lachs
     allergens: ''
     price: '12,80'
     comment: Blattsalate, Rucola, Radicchio, Tomate, Gurke
-  - name: Risotto mit Kürbis und Gorgonzola
+  - name: Risotto mit Garnelen und Rucola
     allergens: ''
     price: '12,80'
     comment: ''
-  - name: Penne Amatriciana
+  - name: Penne alla Norma
     allergens: ''
     price: '12,80'
     comment: ''
-  - name: Linguine vegetarische Carbonara
+  - name: Linguine mit Mixragout (Bolo, Pute, Salsicchia)
+    allergens: ''
+    price: '12,80'
+    comment: mit einem Klecks Bechamel
+  - name: Pinsa mit Birne und Gorgonzola
     allergens: ''
     price: '12,80'
     comment: ''
-  - name: Pinsa mit Gemüse und Schafskäse
-    allergens: ''
-    price: '12,80'
-    comment: ''
-  - name: Ricotta-Spinat-Tortelloni in Tomaten-Basilikum-Sauce
+  - name: Ricotta-Spinat-Tortelloni in Salbeibutter
     allergens: ''
     price: '12,80'
     comment: ''
