@@ -1,5 +1,5 @@
 ---
-title: Weekly Specials 7.12. - 12.12.
+title: Weekly Specials 14.12.-18.12.
 items:
   - name: 'Hauslimo: Apfel-Karotte-Ingwer'
     allergens: ''
