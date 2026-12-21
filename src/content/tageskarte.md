@@ -1,7 +1,7 @@
 ---
-title: Weekly Specials 14.12.-18.12.
+title: Weekly Specials 21,22. und 23.12.
 items:
-  - name: 'Hauslimo: Apfel-Karotte-Ingwer'
+  - name: 'Hauslimo: Winterzauber'
     allergens: ''
     price: '4,80'
     comment: ''
@@ -9,19 +9,19 @@ items:
     allergens: ''
     price: '6,80'
     comment: mit Wiener Würstl +1,50
-  - name: Gemischter Salat Halloumi und Kürbis
+  - name: Gemischter Salat mit Falafel, Pistazien und Granatapfel
     allergens: ''
     price: '12,80'
     comment: Blattsalate, Rucola, Radicchio, Tomate, Gurke
-  - name: Risotto mit Steinpilzen und Pfifferlingen
+  - name: Risotto Ortolana mit Parmesan
+    allergens: ''
+    price: '12,80'
+    comment: mit gewürfeltem Gemüse
+  - name: Penne Amatriciana
     allergens: ''
     price: '12,80'
     comment: ''
-  - name: Penne Fumé Salsiccia
-    allergens: ''
-    price: '12,80'
-    comment: ''
-  - name: Linguine mit Garnelen und Kirschtomaten
+  - name: Linguine mit Aubergine, Tomate, Pesto und Büffelmozzarella
     allergens: ''
     price: '12,80'
     comment: ''
@@ -29,10 +29,10 @@ items:
     allergens: ''
     price: '12,80'
     comment: ''
-  - name: Ricotta-Spinat-Tortelloni in Salbeibutter
+  - name: Ricotta-Spinat-Tortelloni Aurora mit Pecorino
     allergens: ''
     price: '12,80'
-    comment: ''
+    comment: Tomate-Sahne-Sauce
   - name: Vegetarische Lasagne
     allergens: ''
     price: '12,80'
